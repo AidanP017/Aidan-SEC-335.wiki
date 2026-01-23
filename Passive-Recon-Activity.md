@@ -100,12 +100,14 @@ Then using Exiftool, which was installed by running ```sudo apt-get install exif
 # Exploring Resources
 Using search engine tools including [Censys](https://search.censys.io/), [DNSDumpster](https://dnsdumpster.com/), and [Shodan](https://www.shodan.io/), various pieces of information were verified about Etsy in relation to the site reports that were generated.
 
+## Censys
 Using **Censys**, I confirmed that Etsy references etsystatic.com which is used to identify the domain for which the certificate is valid. It also confirmed that Etsy is issued by the **GlobalSign** organization. The full Distinguished Name (DN) also matches the one obtained in the **Netcraft** scan.
 
+## DNSDumpster
 Using **DNSDumpster**, I confirmed that Etsy's IP address and Autonomous System Number (ASN) matches that of the **img0.etsy.com** domain name returned in the **Netcraft** scan. The ASN also matches that of the community.etsy.com domain name returned in the **Netcraft** scan.
 
-And using **Shodan**, I confirmed that Etsy utilizes **Varnish** for managing the web server and caching actions.
-```
+## Shodan
+Using **Shodan**, I confirmed that Etsy utilizes **Varnish** for managing the web server and caching actions.
 ***
 # Further Recon
 As a result of conducting passive reconnaissance on Etsy, the following approaches should be considered when conducting further recon for the organization:
