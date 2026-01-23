@@ -13,3 +13,7 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 * Documenting the impact and management of secure software and server systems for professional peers and managers.
 ***
 ## Wiki Index
+### Week 1: Passive Recon
+[Google Remote Desktop Access](https://github.com/AidanP017/Aidan-SEC-335/wiki/Google-Remote-Desktop-Access)
+
+[Passive Recon Activity]()
