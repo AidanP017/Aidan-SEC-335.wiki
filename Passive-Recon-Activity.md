@@ -19,4 +19,31 @@ Next, I used the [Netcraft](https://searchdns.netcraft.com/) search engine to ge
 | etsy.com | Fastly           | 151.101.129.224 | AS54113  | Varnish                             | JavaScript                          |
 
 ## 2. help.etsy.com
-|
+| Domain   | Hosting Provider | IP Address      | ASN      | Web Server                          | Frameworks                          |
+| -------- | ---------------- | --------------- | -------- | ----------------------------------- | ----------------------------------- |
+| etsy.com | Cloudflare       | 104.18.248.37   | AS13335  | Cloudflare, Envoy                   | Client Pull, JavaScript             |
+
+## 3. community.etsy.com
+| Domain   | Hosting Provider | IP Address      | ASN      | Web Server                          | Frameworks                          |
+| -------- | ---------------- | --------------- | -------- | ----------------------------------- | ----------------------------------- |
+| etsy.com | Google           | 35.227.193.36   | AS396982 | Not Identified                      | Not Identified                      |
+
+## 4. ablink.seller.etsy.com
+| Domain   | Hosting Provider | IP Address      | ASN      | Web Server                          | Frameworks                          |
+| -------- | ---------------- | --------------- | -------- | ----------------------------------- | ----------------------------------- |
+| etsy.com | Amazon           | 52.11.118.109   | AS16509  | Google HTTPS Load Balancer, Varnish | Asynchronous JavaScript, JavaScript |
+
+## 5. api.etsy.com
+| Domain   | Hosting Provider | IP Address      | ASN      | Web Server                          | Frameworks                          |
+| -------- | ---------------- | --------------- | -------- | ----------------------------------- | ----------------------------------- |
+| etsy.com | Fastly           | 199.232.25.224  | AS54113  | Google HTTPS Load Balancer, Varnish | Asynchronous JavaScript, JavaScript |
+
+## 6. investors.etsy.com
+| Domain   | Hosting Provider | IP Address      | ASN      | Web Server                          | Frameworks                          |
+| -------- | ---------------- | --------------- | -------- | ----------------------------------- | ----------------------------------- |
+| etsy.com | Amazon           | 3.165.232.80    | AS16509  | Not Identified                      | JavaScript                          |
+
+## 7. img0.etsy.com
+| Domain   | Hosting Provider | IP Address      | ASN      | Web Server                          | Frameworks                          |
+| -------- | ---------------- | --------------- | -------- | ----------------------------------- | ----------------------------------- |
+| etsy.com | Google           | 35.190.25.237   | AS396982 | Google HTTPS Load Balancer, Varnish | JavaScript                          |
