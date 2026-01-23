@@ -51,7 +51,7 @@ Next, I used the [Netcraft](https://searchdns.netcraft.com/) search engine to ge
 # Downloading Public Documents
 Using the tools **Metagoofil** and **Exiftool**, I downloaded PDF files for the **etsy.com** domain and analyzed their metadata.
 
-To use Metagoofil, I created a directory called **metagoofil** and pulled its repository from https://github.com/opsdisk/metagoofil.git to insert into this directory.
+To use Metagoofil, I created a directory called **metagoofil** and pulled its repository from [GitHub](https://github.com/opsdisk/metagoofil.git) to insert into this directory.
 
 ```
 mkdir metagoofil
