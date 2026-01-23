@@ -47,3 +47,54 @@ Next, I used the [Netcraft](https://searchdns.netcraft.com/) search engine to ge
 | Domain   | Hosting Provider | IP Address      | ASN      | Web Server                          | Frameworks                          |
 | -------- | ---------------- | --------------- | -------- | ----------------------------------- | ----------------------------------- |
 | etsy.com | Google           | 35.190.25.237   | AS396982 | Google HTTPS Load Balancer, Varnish | JavaScript                          |
+***
+# Downloading Public Documents
+Using the tools **Metagoofil** and **Exiftool**, I downloaded PDF files for the **etsy.com** domain and analyzed their metadata.
+
+To use Metagoofil, I created a directory called **metagoofil** and pulled its repository from https://github.com/opsdisk/metagoofil.git to insert into this directory.
+
+```
+mkdir metagoofil
+cd metagoofil
+sudo git clone https://github.com/opsdisk/metagoofil.git
+```
+
+After pulling the repository, another folder called **metagoofil** should be created. In it, I ran the command ```pip3 install google==2.0.1 --break-system-packages``` to avoid any errors about Google search engines while using Metagoofil.
+
+Then, I created a folder called **metagoo_out** in the **/root** directory and moved the **etsy_results.txt** into it. Lastly, I moved the **metagoofil** folder that I created and the **metagoo_out** folder to the **/home** directory.
+
+```
+mkdir metagoo_out
+mv etsy_results.txt metagoo_out
+mv /root/metagoo_out /home
+mv /root/metagoofil /home
+```
+
+Now back in the **metagoofil** folder created by pulling the repository, I ran this command against my text file to determine if any PDF files could be found.
+
+```sudo python3 metagoofil.py -d etsy.com -t pdf -l 10 -f /home/metagoo_out/etsy_results.txt```
+***
+# Creating a Script to Download PDF Files
+After running the last command, I created a script called **download.bash** that would download the list of files to my **metagoo_out** folder. The script was formatted as such:
+
+```
+#! /bin/bash
+input="/home/metagoo_out/etsy_results.txt"
+counter=0
+while read -r line
+do
+        curl --user-agent "Mozilla/5.0" "${line}" -o "/home/metagoo_out/${counter}.pdf"
+        let counter++
+done < "${input}"
+```
+
+After running the script (```sudo bash download.bash```), I obtained a list of files that were added to the **/home/metagoo_out** folder.
+
+<img width="698" height="702" alt="image" src="https://github.com/user-attachments/assets/4abec449-5c52-4200-983b-8ee4176c2c37" />
+
+Then using Exiftool, which was installed by running ```sudo apt-get install exiftool```, I ran the tool against one of the PDF files to view their metadata.
+
+<img width="699" height="343" alt="image" src="https://github.com/user-attachments/assets/dc243db6-58d9-42fb-8e55-9d01c3f9f0a2" />
+
+***
+# 
