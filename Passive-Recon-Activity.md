@@ -97,4 +97,25 @@ Then using Exiftool, which was installed by running ```sudo apt-get install exif
 <img width="699" height="343" alt="image" src="https://github.com/user-attachments/assets/dc243db6-58d9-42fb-8e55-9d01c3f9f0a2" />
 
 ***
-# 
+# Exploring Resources
+Using search engine tools including [Censys](https://search.censys.io/), [DNSDumpster](https://dnsdumpster.com/), and [Shodan](https://www.shodan.io/), various pieces of information were verified about Etsy in relation to the site reports that were generated.
+
+Using **Censys**, I confirmed that Etsy references etsystatic.com which is used to identify the domain for which the certificate is valid. It also confirmed that Etsy is issued by the **GlobalSign** organization. The full Distinguished Name (DN) also matches the one obtained in the **Netcraft** scan.
+
+Using **DNSDumpster**, I confirmed that Etsy's IP address and Autonomous System Number (ASN) matches that of the **img0.etsy.com** domain name returned in the **Netcraft** scan. The ASN also matches that of the community.etsy.com domain name returned in the **Netcraft** scan.
+
+And using **Shodan**, I confirmed that Etsy utilizes **Varnish** for managing the web server and caching actions.
+```
+***
+# Further Recon
+As a result of conducting passive reconnaissance on Etsy, the following approaches should be considered when conducting further recon for the organization:
+
+1. Further recon for networks to scan would focus on analyzing ASNs and IP addresses associated with Etsy’s hosting providers—namely Amazon, Cloudflare, Fastly, and Google. These networks manage the primary web infrastructure and endpoints of the organization.
+
+2. Further recon for systems to scan would focus on seller infrastructure, web pages, and Application Programming Interface (API) endpoints. Scanning these systems would be instrumental to determining Etsy’s enumeration of services and fingerprinting practices.
+
+3. Further recon for data on applications would focus on technological frameworks, cloud providers, and web server software. Identifying the use of applications like Envoy, JavaScript, and Varnish would help indicate the procedures being conducted for data management throughout the organization.
+
+4. Further recon for data on security systems should focus on Transport Layer Security (TLS) protocols, Secure Socket Layer (SSL) certificates, and Content Delivery Network (CDN) protection. Etsy uses version 1.3 of the TLS protocol and its certifications are issued by GlobalSign, however no exact location and state other than the country of its existence could be determined.
+
+5. Further recon for individuals to target would focus on Etsy’s customer support representatives, software engineers, and investor relations contacts. These roles interact frequently with the organization and would potentially define social engineering targets more effectively.
