@@ -29,3 +29,5 @@ To wrap up, I created a Bash script to conduct an NMAP scan of 10.0.5.2-50 with 
 <img width="598" height="501" alt="image" src="https://github.com/user-attachments/assets/60cba332-c84e-479e-974e-d69dbec5d8da" />
 
 ***
+# Troubleshooting
+Although I did not encounter any major issues, I did run into some confusions with how to format my NMAP commands. I did not recall that there was a distinction between the ```sn``` and ```sN``` flags, so that was important to tell apart. At the same time, the ```-oN``` flag at the end of my command to scan the host was meaningless without an argument, so referencing the ```nmap -h``` information was helpful for formatting my commands correctly.
