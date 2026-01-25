@@ -18,4 +18,14 @@ Fping is a more high-performance option for pinging devices that can send reques
 
 ***
 # NMAP
-A
+NMAP is perhaps the most widely used tool for scanning hosts. Here, it was used in conjunction with Wireshark to scan 10.0.5.21 and report that it is up.
+
+<img width="973" height="442" alt="image" src="https://github.com/user-attachments/assets/9ec8245c-8d99-4d7b-9a5f-0fcf90ed2915" />
+
+The results of the Wireshark scan showed no destination port could be determined since ICMP does not use source and destination ports but rather “Type” and “Code” fields for identification. On the other hand, it uses the ICMP protocol similar to the Ping and Fping tests to communicate with the hosts.
+
+To wrap up, I created a Bash script to conduct an NMAP scan of 10.0.5.2-50 with the ```-sn``` flag and output the list of IP addresses to a file called **sweep3.txt**. This script ended up looking similar to my Fping script, however I defined my parameter for my range of IPs differently as well as how I filtered the output. Still, the end results were the same with the addition of 10.0.5.31.
+
+<img width="598" height="501" alt="image" src="https://github.com/user-attachments/assets/60cba332-c84e-479e-974e-d69dbec5d8da" />
+
+***
