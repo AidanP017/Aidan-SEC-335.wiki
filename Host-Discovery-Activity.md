@@ -30,4 +30,4 @@ To wrap up, I created a Bash script to conduct an NMAP scan of 10.0.5.2-50 with 
 
 ***
 # Troubleshooting
-Although I did not encounter any major issues, I did run into some confusions with how to format my NMAP commands. I did not recall that there was a distinction between the ```sn``` and ```sN``` flags, so that was important to tell apart. At the same time, the ```-oN``` flag at the end of my command to scan the host was meaningless without an argument, so referencing the ```nmap -h``` information was helpful for formatting my commands correctly.
+Although I did not encounter any major issues, I did run into some confusions with how to format my NMAP commands. I did not recall that there was a distinction between the ```sn``` and ```sN``` flags, so that was important to tell apart. At the same time, the ```-oN``` flag at the end of my command to scan the host was meaningless without an argument, so referencing the ```nmap -h``` information was helpful for formatting my commands correctly. I also appreciated the note about running any NMAP scan with sudo privileges so that was it gets the most out of the scan, especially when elevated privileges are needed.
