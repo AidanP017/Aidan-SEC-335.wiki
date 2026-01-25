@@ -12,7 +12,7 @@ In addition, I created a Bash script to ping IPs in the range of 10.0.5.2-50 and
 
 ***
 # Fping
-Fping is a more high-performance option for pinging devices that can send requests to multiple hosts simultaneously. To enumerate multiple hosts, I created a Bash script similar to the first one but instead to function with the ```fping``` command. Although the output did not vary, the script involved different parameters to match.
+Fping is a more high-performance option for pinging devices that can send requests to multiple hosts simultaneously. To enumerate multiple hosts, I created a Bash script similar to the first one but instead to function with the ```fping``` command. Although the output did not vary, the script involved different parameters to match---namely defining a base IP excluding the last 8 bits and filtering the range to output only what is desired of the active IPs to the **sweep2.txt** file.
 
 <img width="454" height="480" alt="image" src="https://github.com/user-attachments/assets/bd9b9b4d-c437-42e1-9bbc-191eeabb7632" />
 
