@@ -1,7 +1,7 @@
 # Purpose
-This entry documents various scanning techniques involving NMAP that I performed using my Kali and Windows 10 workstations. This entry is more of a technical guide rather than an assignment overview, so it is a lot more linear.
+This entry provides a guide for port scanning techniques performed using NMAP.
 ***
-# NMAP
+# Techniques
 ## Scanning an IP Address on a Single Port
 Scanning an IP address on a single port on Kali is achieved using the command ```sudo nmap <IP> -p <Port>```.
 
