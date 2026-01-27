@@ -14,6 +14,15 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 ***
 ## Wiki Index
 ### Week 1: Passive Recon
-[Google Remote Desktop Access](https://github.com/AidanP017/Aidan-SEC-335/wiki/Google-Remote-Desktop-Access)
+[Google Chrome Remote Desktop Access](https://github.com/AidanP017/Aidan-SEC-335/wiki/Google-Remote-Desktop-Access)
 
 [Passive Recon Activity](https://github.com/AidanP017/Aidan-SEC-335/wiki/Passive-Recon-Activity)
+
+### Week 2: Active Recon
+[Google Chrome Remote Desktop Access](https://github.com/AidanP017/Aidan-SEC-335/wiki/Google-Remote-Desktop-Access) **[Updated]**
+
+[Host Discovery Activity](https://github.com/AidanP017/Aidan-SEC-335/wiki/Host-Discovery-Activity)
+
+[NMAP Port Scanning](https://github.com/AidanP017/Aidan-SEC-335/wiki/Guide-to-NMAP-Port-Scanning)
+
+[Port Scanning Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Port-Scanning-Reflection)
