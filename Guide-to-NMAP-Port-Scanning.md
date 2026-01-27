@@ -1,5 +1,5 @@
 # Purpose
-This entry provides a guide for port scanning techniques performed using NMAP.
+This entry provides a guide for port scanning techniques performed using NMAP. This is not conclusive and will be added to over time.
 ***
 # Techniques
 ## Scanning an IP Address on a Single Port
