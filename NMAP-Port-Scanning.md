@@ -20,4 +20,11 @@ This is largely an extension of the previous command, but some additional inform
 
 <img width="1080" height="338" alt="image" src="https://github.com/user-attachments/assets/73a0f964-2c53-4a41-8f8c-8551727e618c" />
 
+## The -A Flag
+This is one of the more detailed scans that can be performed using NMAP. It attempts to detect the operating system, its version, perform script scanning, and trace the route associated with the IP involved.
+
+```sudo nmap -A <IP> -p <Port>```
+
+<img width="883" height="671" alt="image" src="https://github.com/user-attachments/assets/43033438-94dd-41c0-9440-6ad81aed084d" />
+
 ## 
