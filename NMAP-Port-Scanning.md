@@ -1,5 +1,5 @@
 # Purpose
-For this assignment, the goal was to perform various port scanning techniques using NMAP on our Kali and Windows 10 workstations.
+This entry documents various scanning techniques involving NMAP that I performed using my Kali and Windows 10 workstations. This entry is more of a technical guide rather than an assignment overview, so it is a lot more linear.
 ***
 # NMAP
 ## Scanning an IP Address on a Single Port
