@@ -27,4 +27,17 @@ This is one of the more detailed scans that can be performed using NMAP. It atte
 
 <img width="883" height="671" alt="image" src="https://github.com/user-attachments/assets/43033438-94dd-41c0-9440-6ad81aed084d" />
 
-## 
+## Scanning an IP Address on Multiple Ports
+NMAP scans can also be conducted on an IP using multiple ports. The command is formatted similarly to the one for single ports, but does vary in the syntax for ports used. Ports can be separated by commas or established as a range with a hyphen.
+
+```sudo nmap <IP> -p <Ports>```
+
+**Examples**:
+With Commas: ```sudo nmap 192.168.27.1 -p 1,2,3,4```
+With a Hyphen: ```sudo nmap 192.168.27.1 -p 1-4```
+
+<img width="622" height="281" alt="image" src="https://github.com/user-attachments/assets/25cd96cc-d86a-4baf-837d-e8d2bfa9e299" />
+
+<img width="611" height="221" alt="image" src="https://github.com/user-attachments/assets/75a90036-9903-4957-8e79-078a9585ceda" />
+
+> Note: Scanning an IP using multiple ports can also be performed with the -sV, -A, and other flags.
