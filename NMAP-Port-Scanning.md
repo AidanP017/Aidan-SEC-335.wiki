@@ -9,7 +9,7 @@ Although the command can be run without sudo privileges, it is recommended to ru
 
 Ideally, this type of scan will report that the host is up as well as the state and service of the port involved.
 
-<img width="527" height="208" alt="image" src="https://github.com/user-attachments/assets/3b395b3f-c5bb-414f-91f4-314d1616a459" />
+<img width="587" height="227" alt="image" src="https://github.com/user-attachments/assets/304a952a-8088-404e-acbc-2fd5863e4609" />
 
 ## Scanning for Version Detection
 NMAP can also attempt to get specific version information on a system by using the -sV flag.
@@ -18,23 +18,23 @@ NMAP can also attempt to get specific version information on a system by using t
 
 This is largely an extension of the previous command, but some additional information will be provided if available.
 
-<img width="1080" height="338" alt="image" src="https://github.com/user-attachments/assets/73a0f964-2c53-4a41-8f8c-8551727e618c" />
+<img width="1208" height="372" alt="image" src="https://github.com/user-attachments/assets/f4fe5d45-1d57-40e3-8a9c-7975e61af491" />
 
 ## The -A Flag
 This is one of the more detailed scans that can be performed using NMAP. It attempts to detect the operating system, its version, perform script scanning, and trace the route associated with the IP involved.
 
 ```sudo nmap -A <IP> -p <Port>```
 
-<img width="883" height="671" alt="image" src="https://github.com/user-attachments/assets/43033438-94dd-41c0-9440-6ad81aed084d" />
+<img width="991" height="751" alt="image" src="https://github.com/user-attachments/assets/9ec0d659-75a7-4568-b4c0-6cf1248adc4a" />
 
 ## Scanning an IP Address on Multiple Ports
 NMAP scans can also be conducted on an IP using multiple ports. The command is formatted similarly to the one for single ports, but does vary in the syntax for ports used. Ports can be separated by commas or established as a range with a hyphen.
 
-```sudo nmap <IP> -p <Ports>```
+Command: ```sudo nmap <IP> -p <Ports>```
 
-**Examples**:
-With Commas: ```sudo nmap 192.168.27.1 -p 1,2,3,4```
-With a Hyphen: ```sudo nmap 192.168.27.1 -p 1-4```
+Example With Commas: ```sudo nmap 192.168.27.1 -p 1,2,3,4```
+
+Example With a Hyphen: ```sudo nmap 192.168.27.1 -p 1-4```
 
 <img width="622" height="281" alt="image" src="https://github.com/user-attachments/assets/25cd96cc-d86a-4baf-837d-e8d2bfa9e299" />
 
