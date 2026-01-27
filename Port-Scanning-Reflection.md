@@ -1,0 +1,9 @@
+# Purpose
+This entry reflects on the various scanning techniques involving NMAP that I performed using my Kali and Windows 10 workstations during Week 2.
+***
+# Reflection
+Port scanning is a very effective method for learning about computers, services, and other intel. With regard to active reconnaissance, it is an essential process for examining live hosts across networks. Scanning techniques like Ping Sweeps and Transmission Control Protocol (TCP)/User Datagram Protocol (UDP) Scanning can reveal a great deal of information about live hosts, even if Internet Control Message Protocol (ICMP) connections are blocked.
+
+Of the many tools, Network Mapper (NMAP) is arguably the most widely used tool. It has the potential to determine active computers on a target network, listening ports, running services, operating systems, and user credentials. It can scan one or multiple ports as well as trace routes with the appropriate flags. Although port scans can be performed in conjunction with NMAP, this tool is more effective at scanning by itself due to being more efficient. As a rule of thumb, it is recommended to perform host discovery and port scanning exercises first, then perform a service detection (-sV) scan against specific ports (-p) for multiple targets.
+
+The port scanning assignments for this week involved performing such techniques on Kali and Windows 10 workstations. The Kali VM acted as the initiator of the scans, while the Windows 10 VM acted as the receiver of the scans. In general, conducting port scans was not a confusing process and straightforward to follow. In particular, NMAP is a useful tool for its wide repertoire of uses in examining a host. And this [guide](https://github.com/AidanP017/Aidan-SEC-335/wiki/Guide-to-NMAP-Port-Scanning) will serve as a beneficial reference for utilizing the tool.
