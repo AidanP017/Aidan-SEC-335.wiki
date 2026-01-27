@@ -23,6 +23,6 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 
 [Host Discovery Activity](https://github.com/AidanP017/Aidan-SEC-335/wiki/Host-Discovery-Activity)
 
-[NMAP Port Scanning](https://github.com/AidanP017/Aidan-SEC-335/wiki/Guide-to-NMAP-Port-Scanning)
+[Guide to NMAP Port Scanning](https://github.com/AidanP017/Aidan-SEC-335/wiki/Guide-to-NMAP-Port-Scanning)
 
 [Port Scanning Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Port-Scanning-Reflection)
