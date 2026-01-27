@@ -9,4 +9,6 @@ Although the command can be run without sudo privileges, it is recommended to ru
 
 Ideally, this type of scan will report that the host is up as well as the state and service of the port involved.
 
+<img width="527" height="208" alt="image" src="https://github.com/user-attachments/assets/3b395b3f-c5bb-414f-91f4-314d1616a459" />
+
 ## 
