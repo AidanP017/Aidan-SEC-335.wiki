@@ -37,7 +37,7 @@ First, navigate to the home page for [Chrome Remote Desktop](https://remotedeskt
 
 <img width="1665" height="786" alt="image" src="https://github.com/user-attachments/assets/7edee46b-c8ae-47dc-ac84-0f135675f42e" />
 
-## Run the .msi Installer
+## Running the .msi Installer
 After the download has completed, run the installation package file to install Remote Desktop on the system.
 
 <img width="750" height="227" alt="image" src="https://github.com/user-attachments/assets/bce5d7f1-48f0-4d9c-a70b-855f422867f5" />
