@@ -1,4 +1,4 @@
-# Welcome to the Aidan-SEC-335 Wiki!
+<center> # Welcome to the Aidan-SEC-335 Wiki! </center>
 
 ## Wiki Description
 This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course examines information security flaws and vulnerabilities in software systems, common network services, and internet servers, as well as increasing security awareness and remediation practices in organizations. Central topics include:
