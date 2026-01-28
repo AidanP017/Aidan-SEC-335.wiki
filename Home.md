@@ -1,6 +1,5 @@
 # Welcome to the Aidan-SEC-335 Wiki!
-## Main Account Page: https://github.com/AidanP017
-***
+
 ## Wiki Description
 This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course examines information security flaws and vulnerabilities in software systems, common network services, and internet servers, as well as increasing security awareness and remediation practices in organizations. Central topics include:
 
@@ -11,7 +10,7 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 * Applying best information security practices for software systems to meet the needs of an organization.
 * Selecting the optimal tools for implementing software systems and server-based internet applications with respect to project constraints.
 * Documenting the impact and management of secure software and server systems for professional peers and managers.
-***
+
 ## Wiki Index
 ### Week 1: Passive Recon
 [Google Chrome Remote Desktop Access](https://github.com/AidanP017/Aidan-SEC-335/wiki/Google-Chrome-Remote-Desktop-Access)
