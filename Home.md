@@ -25,3 +25,8 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 [Host Discovery Activity](https://github.com/AidanP017/Aidan-SEC-335/wiki/Host-Discovery-Activity)
 
 [Port Scanning Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Port-Scanning-Reflection)
+
+### Week 3: DNS
+[Guide to DNS Enumeration](https://github.com/AidanP017/Aidan-SEC-335/wiki/Guide-to-DNS-Enumeration)
+
+[DNS Enumeration Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/DNS-Enumeration-Reflection)
