@@ -43,3 +43,9 @@ Ideally, this command will return the host's IP in a reversed fashion (so 192.16
 18.5.168.192.in-addr.arpa  name = bios.shire.org.
 ```
 ***
+## Using NMAP
+Network Mapper (NMAP) can also be utilized to find DNS servers. For example, you can run a command like ```sudo nmap -Pn 192.168.5.0/24 -p 53 --open``` to scan a single TCP port across a network and only report ports that are open.
+
+You can also use NMAP to perform a reverse lookup. Using a command like ```sudo nmap -sL --dns-servers 192.168.5.19 192.168.5.0/24```, you can list targets while specifying a DNS server. Ideally, this command will output results similar to the ```nslookup``` command above.
+***
+## 
