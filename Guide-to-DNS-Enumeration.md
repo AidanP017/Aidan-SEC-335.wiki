@@ -1,7 +1,8 @@
 # Purpose
 This entry provides a guide for Domain Name System (DNS) enumeration techniques performed using Linux Bash. This may not be conclusive and may be added to over time.
 ***
-# Scanning an IP Address While Targeting the DNS Port
+# Techniques
+## Scanning an IP Address While Targeting the DNS Port
 Using a Bash script and proper command syntax, it is possible to scan an IP address while targeting a port such as the Transmission Control Protocol (TCP) port associated with DNS. Below is an example of a script that can be used.
 
 ```
@@ -27,5 +28,18 @@ If you followed the script outline above, it would return the IP address and por
 ```
 ip, port
 192.168.5.19, 53
+```
+***
+## Performing a DNS Reverse Lookup
+Using Bash, you can also perform a DNS reverse lookup on a specific DNS server.
+
+Using the ```nslookup``` command, a reverse lookup can be performed by using a DNS server (say 192.168.5.19) to look up a host (say 192.168.5.18).
+
+Example: ```nslookup 192.168.5.18 192.168.5.19```
+
+Ideally, this command will return the host's IP in a reversed fashion (so 192.168.5.18 becomes 18.5.168.192) and the name of the DNS name server similar to this output:
+
+```
+18.5.168.192.in-addr.arpa  name = bios.shire.org.
 ```
 ***
