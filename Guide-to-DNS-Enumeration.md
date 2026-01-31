@@ -3,7 +3,7 @@ This entry provides a guide for Domain Name System (DNS) enumeration techniques 
 ***
 # Techniques
 ## Scanning an IP Address While Targeting the DNS Port
-Using a Bash script and proper command syntax, it is possible to scan an IP address while targeting a port such as the Transmission Control Protocol (TCP) port associated with DNS. [Here](https://raw.githubusercontent.com/AidanP017/Aidan-SEC-335/refs/heads/main/week3/portscanner2.bash) is an example of a script that can be used.
+Using a Bash script and proper command syntax, it is possible to scan an IP address while targeting a port such as the Transmission Control Protocol (TCP) port associated with DNS. [Here](https://github.com/AidanP017/Aidan-SEC-335/blob/main/week3/portscanner2.bash) is an example of a script that can be used.
 
 By running the script in a command, followed by specifying a network prefix and port, you can scan the network for DNS information.
 
@@ -23,7 +23,7 @@ Using the ```nslookup``` command, a reverse lookup can be performed by using a D
 
 Example: ```nslookup 192.168.5.18 192.168.5.19```
 
-You can also write a script that takes a network prefix and DNS server to perform a lookup similar to this [one](https://raw.githubusercontent.com/AidanP017/Aidan-SEC-335/refs/heads/main/week3/dns-resolver.bash).
+You can also write a script that takes a network prefix and DNS server to perform a lookup similar to this [one](https://github.com/AidanP017/Aidan-SEC-335/blob/main/week3/dns-resolver.bash).
 
 Ideally, this command will return the host's IP in a reversed fashion (so 192.168.5.18 becomes 18.5.168.192) and the name of the DNS name server similar to this output:
 
