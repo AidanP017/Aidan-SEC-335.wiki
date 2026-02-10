@@ -30,3 +30,8 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 [Guide to DNS Enumeration](https://github.com/AidanP017/Aidan-SEC-335/wiki/Guide-to-DNS-Enumeration)
 
 [DNS Enumeration Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/DNS-Enumeration-Reflection)
+
+### Week 4: Manual Vulnerability Detection
+[Exploiting Cupcake Activity](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Cupcake-Activity)
+
+[Exploiting Cupcake Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Cupcake-Reflection)
