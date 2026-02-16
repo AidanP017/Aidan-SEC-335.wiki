@@ -15,4 +15,10 @@ cewl -d 0 -w filename.txt <URL>
 The second command shown above uses ```cewl``` with the ```-d``` and ```-w``` flags to set the link depth to 0, only crawl the single URL, and write the wordlist to a text file.
 
 # Using rsmangler
-Using the rsmangler tool, 
+Using the rsmangler tool, I took my wordlists and mangled them by adding various characters and flags. The goal was to mangle my wordlists to produce an HTTP password associated with the first name for each bio.
+
+```rsmangler --min 9 --max 12 --file filename.txt --output filename2.txt```
+
+The above command uses ```rsmangler``` to mangle the wordlist in **filename.txt** to **filename2.txt** with a minimum of 9 characters and a maximum of 12 characters.
+***
+# 
