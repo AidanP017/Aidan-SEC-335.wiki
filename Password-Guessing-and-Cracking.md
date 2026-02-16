@@ -21,4 +21,9 @@ Using the rsmangler tool, I took my wordlists and mangled them by adding various
 
 The above command uses ```rsmangler``` to mangle the wordlist in **filename.txt** to **filename2.txt** with a minimum of 9 characters and a maximum of 12 characters.
 ***
-# 
+# The dirb Command
+The ```dirb``` command was also useful for obtaining more information on the website such as hidden directories. For example, you can test ```dirb http://<IP>/ -r``` to perform a non-recursive scan on a URL and look for said hidden directories if able to be displayed.
+***
+# Cracking the HTTP Password
+
+Hydra and Medusa
