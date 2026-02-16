@@ -41,3 +41,10 @@ Example With a Hyphen: ```sudo nmap 192.168.27.1 -p 1-4```
 <img width="611" height="221" alt="image" src="https://github.com/user-attachments/assets/75a90036-9903-4957-8e79-078a9585ceda" />
 
 > Note: Scanning an IP using multiple ports can also be performed with the -sV, -A, and other flags.
+
+## Scanning Using Top Ports
+NMAP scans can be conducted for an interval of top ports, which is especially useful for uncovering service versions.
+
+You can use the same ```sudo nmap -sV <IP>``` but include the ```--top-ports``` portion and specify an integer of the top ports to scan with.
+
+**Example:** ```sudo nmap -sV --top-ports 100 192.168.27.1```
