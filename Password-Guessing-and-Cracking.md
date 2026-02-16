@@ -33,4 +33,13 @@ The above command uses ```hydra``` to guess the correct password for the individ
 
 Ideally, it should be possible to enter the discovered HTTP credentials into the prompt for administrative access and accessing the **/admin/** page on the web server.
 ***
-# 
+# Brute Force of System Accounts
+The target server also had SSH login accounts for the same staff members but with usernames in the form of **firstname.lastname**.
+
+Using the ```hydra``` command, I used the mangled wordlist as well as additional ones with different words to obtain the SSH credentials for each named user on the bio.
+
+```hydra -l firstname.lastname -P mangled_list.txt <IP> -t 4 ssh```
+
+This command uses ```hydra``` to guess the correct password for the individual user by reviewing each password in the text file, but this time with the intent of obtaining SSH credentials associated with the IP. The ```-t 4``` portion indicates that no more than 4 tasks will be performed per server to reduce exhaustion.
+
+The ideal result of this command will reveal SSH credentials associated with each user that could be used to initiate an SSH connection with the IP if desired.
