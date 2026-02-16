@@ -25,5 +25,12 @@ The above command uses ```rsmangler``` to mangle the wordlist in **filename.txt*
 The ```dirb``` command was also useful for obtaining more information on the website such as hidden directories. For example, you can test ```dirb http://<IP>/ -r``` to perform a non-recursive scan on a URL and look for said hidden directories if able to be displayed.
 ***
 # Cracking the HTTP Password
+Using the Hydra tool, I cracked the HTTP passwords for each bio to bypass authentication on protected directories on the web server. This involved using the list generated from ```rsmangler``` and running it with the ```hydra``` command against the directory on the web server that prompts for administrative credentials.
 
-Hydra and Medusa
+```hydra -l <user> -P mangled_list.txt <IP> http-get /admin/```
+
+The above command uses ```hydra``` to guess the correct password for the individual user (marked with the ```-l``` flag) by reviewing every password in the text file (marked with the ```-P``` flag). The ```http-get /admin/``` portion indicates the syntax to obtain HTTP credentials to access the **/admin/** directory on the web server in relation to the specified user.
+
+Ideally, it should be possible to enter the discovered HTTP credentials into the prompt for administrative access and accessing the **/admin/** page on the web server.
+***
+# 
