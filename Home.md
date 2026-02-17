@@ -35,3 +35,6 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 [Exploiting Cupcake Activity](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Cupcake-Activity)
 
 [Exploiting Cupcake Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Cupcake-Reflection)
+
+### Week 5: Password Guessing
+[Password Guessing and Checking](https://github.com/AidanP017/Aidan-SEC-335/wiki/Password-Guessing-and-Cracking)
