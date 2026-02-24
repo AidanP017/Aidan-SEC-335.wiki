@@ -20,6 +20,8 @@ The format of the **/etc/shadow** file is typically displayed with the username,
 ```eli101...```: Represents the salt of the hash.
 
 ```zx2g...:::```: Represents the hashed password.
+
+This source from [Linuxize](https://linuxize.com/post/etc-shadow-file/) was particularly useful for understanding how the algorithm within the **/etc/shadow** file relates to the flags that may need to be passed to the program.
 ***
 # The unshadow Utility
 The **unshadow** utility is useful for creating files that can be used to crack password hashes. For example, ```unshadow hashes.txt > unshadowed.txt``` would use the **unshadow** utility on **hashes.txt** to create a useable file for cracking the password hashes in the form of **unshadowed.txt**.
@@ -51,5 +53,3 @@ The ```hashcat``` tool is arguably superior to JtR for cracking password hashes.
 ```small.txt```: Specifies the wordlist used in the attack.
 
 > Note: The text files used will vary based on the files involved, but the syntax command for the tool above is a helpful rule of thumb in using ```hashcat```.
-***
-#
