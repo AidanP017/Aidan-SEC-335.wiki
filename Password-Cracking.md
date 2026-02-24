@@ -11,10 +11,14 @@ The format of the **/etc/shadow** file is typically displayed with the username,
 
 **Example:** alice:$6$rounds=1000$eli101...$9kmp...$zx2g...:::
 
-```alice```: Represents the name of the user
+```alice```: Represents the name of the user.
+
 ```$6$```: Indicates the type of hashing algorithm used.
+
 ```rounds=1000```: Indicates the number of iterations that the algorithm performs to generate a hash.
+
 ```eli101...```: Represents the salt of the hash.
+
 ```zx2g...:::```: Represents the hashed password.
 ***
 #
