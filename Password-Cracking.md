@@ -21,4 +21,16 @@ The format of the **/etc/shadow** file is typically displayed with the username,
 
 ```zx2g...:::```: Represents the hashed password.
 ***
-#
+# The unshadow Utility
+The **unshadow** utility is useful for creating files that can be used to crack password hashes. For example, ```unshadow hashes.txt > unshadowed.txt``` would use the **unshadow** utility on **hashes.txt** to create a useable file for cracking the password hashes in the form of **unshadowed.txt**.
+***
+# Cracking With John the Ripper (JtR)
+Using JtR, you can crack the hashes in **unshadowed.txt**.
+
+The basic command to use JtR is ```john <file>```, however you can also specify wordlists to use in cracking the hashes.
+
+For example, ```john --wordlist=wordlist.txt --rules unshadowed.txt``` would use JtR to crack the hashes in **unshadowed.txt** by referencing entries in **wordlist.txt**.
+
+After JtR finishes cracking the hashes, **unshadowed.txt** can be viewed again to see the results but with the command ```john --show unshadowed.txt``` instead of the ```cat``` command.
+***
+# 
