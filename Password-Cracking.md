@@ -49,5 +49,7 @@ The ```hashcat``` tool is arguably superior to JtR for cracking password hashes.
 ```unshadowed.txt```: Specifies the file containing the hashes to crack.
 
 ```small.txt```: Specifies the wordlist used in the attack.
+
+> Note: The text files used will vary based on the files involved, but the syntax command for the tool above is a helpful rule of thumb in using ```hashcat```.
 ***
 #
