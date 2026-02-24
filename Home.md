@@ -38,3 +38,8 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 
 ### Week 5: Password Guessing
 [Password Guessing](https://github.com/AidanP017/Aidan-SEC-335/wiki/Password-Guessing)
+
+### Week 6: Password Cracking
+[Password Cracking](https://github.com/AidanP017/Aidan-SEC-335/wiki/Password-Cracking)
+
+[Password Cracking Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Password-Cracking-Reflection)
