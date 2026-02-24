@@ -1,5 +1,5 @@
 # Purpose
-In this activity, the goal was to use our Kali VMs to perform password guessing and cracking techniques for an IP address hosting a web server with listings of bios.
+In this activity, the goal was to use our Kali VMs to perform password guessing techniques for an IP address hosting a web server with listings of bios.
 ***
 # Referencing nslookup and NMAP
 Referencing nslookup and [NMAP](https://github.com/AidanP017/Aidan-SEC-335/wiki/Guide-to-NMAP-Port-Scanning), I determined the hostname of the IP and any listening TCP services that include service versions.
