@@ -33,4 +33,21 @@ For example, ```john --wordlist=wordlist.txt --rules unshadowed.txt``` would use
 
 After JtR finishes cracking the hashes, **unshadowed.txt** can be viewed again to see the results but with the command ```john --show unshadowed.txt``` instead of the ```cat``` command.
 ***
-# 
+# Cracking with hashcat
+The ```hashcat``` tool is arguably superior to JtR for cracking password hashes. The below syntax is often advised when using this tool as a command.
+
+```hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt small.txt```
+
+```hashcat```: The command itself.
+
+```-m 1800```: Indicates the algorithm or method used that produced the hash (i.e. SHA-512).
+
+```-a 0```: Indicates the attack method in which the hash will be cracked (i.e. dictionary attack).
+
+```-o cracked.txt```: Specifies to write the results to this file.
+
+```unshadowed.txt```: Specifies the file containing the hashes to crack.
+
+```small.txt```: Specifies the wordlist used in the attack.
+***
+#
