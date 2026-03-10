@@ -24,7 +24,7 @@ exit
 With the listening connection established, it could be possible to access the script on the IP from a web browser or by utilizing the ```curl``` command directed to the URL.
 
 ## Using a PowerShell Reverse Shell
-Windows PowerShell can also be used to establish a remote shell connection, however this will likely require disabling Windows Defender and antivirus protection on the Windows system which will safeguard against penetration testing efforts.
+Windows PowerShell can also be used to establish a reverse shell connection, however this will likely require disabling Windows Defender and antivirus protection on the Windows system which will safeguard against penetration testing efforts.
 
 Turning off these protections is accomplished by:
 
@@ -32,7 +32,11 @@ Turning off these protections is accomplished by:
 2. Selecting **Manage settings** under **Virus & threat protection settings**
 3. Toggling off the switch for **Real-time protection**
 
-From that point, it will be possible to use the Windows command prompt to execute a remote shell connection in a similar vein as the Rocky Linux VM with the Kali VM.
+From that point, it will be possible to use the Windows command prompt to execute a reverse shell connection in a similar vein as the Rocky Linux VM with the Kali VM.
 
 ## Reflection
-I liked being able to use Wireshark to capture 4449/TCP connections to capture commands entered through the nc session, so long as the TCP stream made them visible.
+I found the use of reverse shells to be a little more difficult than using the [Weevely tool](https://github.com/AidanP017/Aidan-SEC-335/wiki/Weevely-Documentation), but they started to make more sense the more I practiced with them. It was also helpful to use Wireshark for traffic analysis of reverse shell connections, particularly 4449/TCP connections involving commands entered through the **nc** session.
+
+I found it easier to leverage an uploaded web shell script which I knew I could determine the permissions for, but it was not guaranteed to be a surefire smooth process. My biggest confusion with the reverse shell techniques was knowing how to properly create scripts for them, since especially Python scripts can be very strict about how they are formatted. Understanding how the listening and target IPs are distinguished was also initially confusing, but this did make sense with more research.
+
+I think that it would be helpful for me to understand more clearly how scripts like those of Python and PHP work in the context of reverse shells, which was a trickier case with the former code. Otherwise, using reverse shell techniques was constructive and made as much sense as it needed to.
