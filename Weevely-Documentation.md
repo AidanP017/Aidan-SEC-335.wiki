@@ -16,9 +16,7 @@ sudo chown user:group /opt/weevely
 
 2. Copying **/usr/share/weevely** to **/opt**
 
-```
-cp -r /usr/share/weevely /opt/weevely/weevely-src```
-
+```cp -r /usr/share/weevely /opt/weevely/weevely-src```
 
 3. Creating and activating a virtual environment
 
@@ -30,21 +28,15 @@ source .venv/bin/activate
 
 4. Installing the missing dependencies
 
-```
-pip install mako pyyaml PySocks python-dateutil telnetlib3 setuptools prettytable
-```
+```pip install mako pyyaml PySocks python-dateutil telnetlib3 setuptools prettytable```
 
 5. Patching telnetlib
 
-```
-echo "import telnetlib3 as telnetlib" > .venv/lib/python3.13/site-packages/telnetlib.py
-```
+```echo "import telnetlib3 as telnetlib" > .venv/lib/python3.13/site-packages/telnetlib.py```
 
 6. Testing Weevely Manually
 
-```
-python /opt/weevely/weevely-src/weevely.py <URL> <password>
-```
+```python /opt/weevely/weevely-src/weevely.py <URL> <password>```
 
 Before this, I had created a PHP agent, uploaded it to a Linux target, and carried on a session with Weevely to access the compromised system.
 
@@ -56,4 +48,6 @@ scp agent.php user@remote_IP:~
 Then using Weevely, I could run it against a URL with the password of a user to access.
 
 ## Reflection
-A
+I found the use of Weevely to be straightforward and handy for learning about post-exploitation in a controlled environment. The issue with the dependencies was a setback, but the solution worked as intended and made using the tool smooth. I also thought that the use of Weevely with other tools like Wireshark was very insightful for understanding how it can monitor these sessions and affect the display of Transmission Control Protocol (TCP) streams---whether clear-text or encrypted.
+
+I do like that the formatting of a Weevely session compared to a session established by a PHP shell is more cleaner and better replicates the appearance of the actual terminal on the compromised system. Using Weevely was a unique experience and constructive for learning further about post-exploitation and remote administration.
