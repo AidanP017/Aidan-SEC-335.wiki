@@ -10,6 +10,21 @@ By using a Rocky Linux VM in conjunction with a Kali Linux VM, I could create a 
 
 Establishing this connection generally requires the IP of the listening VM, using the ```nc``` command to begin the connection, and running a bash command to start an interactive shell and connect its input and output to a TCP connection on the IP and port.
 
+## Leveraging an Uploaded Web Shell
+A remote web shell can also be uploaded and leveraged to connect back to a listener. For example, I could create a script like **reverse_shell.php** with a command to start an interactive shell upon access---whether in a web browser or a command prompt. This could be uploaded through a component like an FTP server with anonymous access to an IP that can be accessed.
+
+```
+sudo vi reverse_shell.php
+sudo chmod 777 reverse_shell.php
+ftp <IP>
+bin
+put reverse_shell.php
+exit
+```
+
+With the listening connection established, it could be possible to access the script on the IP from a web browser or by utilizing the ```curl``` command directed to the URL.
+
+## 
 
 ## Reflection
 I liked being able to use Wireshark to capture 4449/TCP connections to capture commands entered through the nc session, so long as the TCP stream made them visible.
