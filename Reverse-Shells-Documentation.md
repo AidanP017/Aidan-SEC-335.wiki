@@ -24,7 +24,16 @@ exit
 
 With the listening connection established, it could be possible to access the script on the IP from a web browser or by utilizing the ```curl``` command directed to the URL.
 
-## 
+## Using a PowerShell Reverse Shell
+Windows PowerShell can also be used to establish a remote shell connection, however this will likely require disabling Windows Defender and antivirus protection on the Windows system which will safeguard against penetration testing efforts.
+
+Turning off these protections is accomplished by:
+
+1. Navigating to **Virus & threat protection**
+2. Selecting **Manage settings** under **Virus & threat protection settings**
+3. Toggling off the switch for **Real-time protection**
+
+From that point, it will be possible to use the Windows command prompt to execute a remote shell connection in a similar vein as the Rocky Linux VM with the Kali VM.
 
 ## Reflection
 I liked being able to use Wireshark to capture 4449/TCP connections to capture commands entered through the nc session, so long as the TCP stream made them visible.
