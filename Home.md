@@ -48,3 +48,8 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 [Exploiting Pippin Lab](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Pippin-Lab)
 
 [Exploiting Pippin Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Pippin-Reflection)
+
+### Week 8: Reverse Shells
+[Reverse Shells Documentation](https://github.com/AidanP017/Aidan-SEC-335/wiki/Reverse-Shells-Documentation)
+
+[Weevely Documentation](https://github.com/AidanP017/Aidan-SEC-335/wiki/Weevely-Documentation)
