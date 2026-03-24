@@ -53,3 +53,8 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 [Reverse Shells Documentation](https://github.com/AidanP017/Aidan-SEC-335/wiki/Reverse-Shells-Documentation)
 
 [Weevely Documentation](https://github.com/AidanP017/Aidan-SEC-335/wiki/Weevely-Documentation)
+
+### Week 10: SQLi
+[Exploiting Gloin Lab](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Gloin-Lab)
+
+[Exploiting Gloin Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Gloin-Reflection)
