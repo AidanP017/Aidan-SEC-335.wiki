@@ -1,6 +1,6 @@
 # Purpose
 This entry documents hunting techniques used for Set User ID (SUID) programs and world-writable files on a Rocky Linux system used in week 11 of the semester.
-**
+***
 # SUID Programs
 Generally, the ```find``` command is an effective command for searching SUID programs on a system. It can search for files and directories based on various criteria.
 
