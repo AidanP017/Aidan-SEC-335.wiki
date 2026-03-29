@@ -19,7 +19,7 @@ Using the ```stat``` command followed by the name of a SUID program also helps l
 Example: **Access: (4755/-rwsr-xr-x)**
 ***
 # World-Writable Files
-For world-writable files, the ```find``` command is equally useful. As alluded to earlier, a specifier like ```-perm -4000``` finds files with the SUID bit set, or SUID programs. But this specifier is changeable based on the type of file desired to be searched.
+For world-writable files, the ```find``` command is equally useful. As alluded to earlier, a specifier like ```-perm -4000``` finds files with the SUID bit set, or SUID programs. But this specifier is changeable based on the type of file permissions to indicate.
 
 A specifier like ```-perm -o=w``` can be used to find world-writable files on the system or in a certain directory. Generally, this specifier finds files that have had ```chmod o+w``` executed on it. This specifier can be used in conjunction with other specifiers to find world-writable files in a particular way while suppressing error messages.
 
