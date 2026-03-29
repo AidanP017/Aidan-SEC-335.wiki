@@ -14,7 +14,7 @@ A specifier like ```-perm -4000``` can be used to find files with the SUID bit s
 
 And a specifier like ```-print 2>/dev/null``` can be used to only print each file path while hiding errors that deny permission.
 
-Using the ```stat``` command followed by a name of a SUID program also helps list details about the program including its permissions for access.
+Using the ```stat``` command followed by the name of a SUID program also helps list details about the program including its permissions for access.
 
 Example: **Access: (4755/-rwsr-xr-x)**
 ***
