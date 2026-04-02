@@ -58,3 +58,6 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 [Exploiting Gloin Lab](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Gloin-Lab)
 
 [Exploiting Gloin Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Gloin-Reflection)
+
+### Week 11: Permission Errors
+[Exploiting Nancurunir Lab and Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Nancurunir-Lab-and-Reflection)
