@@ -38,4 +38,19 @@ set USERNAME <user>
 set PASSWORD <password>
 ```
 
-3. 
+3. Starting the Exploit --> This is performed once all options have been configured. Exploitation sessions can be monitored, and a command like ```getuid``` can verify access to the system by returning its username.
+
+```
+exploit
+sessions -i
+sessions 1
+```
+
+4. Using the ```shell``` command --> While running an exploit, an interactive shell with the target machine can be opened to gain a greater foothold and gather more information.
+
+```shell (this will also make running native commands more cleaner)```
+
+Using the ```search``` function is also key when utilizing Metasploit. This makes the tool even more robust to use in practice.
+***
+# Reflection
+TBA
