@@ -53,4 +53,6 @@ sessions 1
 Using the ```search``` function is also key when utilizing Metasploit. This makes the tool even more robust to use in practice.
 ***
 # Reflection
-TBA
+Right off the bat, Metasploit was a great tool to use since it streamlined the process involved in hand-crafted exploitation practices. Its configuration still takes time and effort, but it felt more straightforward to approach especially with previous knowledge of the target systems under my belt. Everything about Metasploit is module-based, so you are realistically working under one umbrella compared to numerous tools, and I like that ease.
+
+The tool's framework is also heavily customizable and user-friendly, but it does admittedly take a solid layer of understanding to grasp. I have not really had any experience with it in the past, but it is a tool that I would like to learn more about and apply if I am involved in professional penetration testing procedures.
