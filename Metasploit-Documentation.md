@@ -21,11 +21,21 @@ The tool uses modules to manage everything. They include **Auxiliary**, **Encode
 
 The main things to consider were:
 
-1. The ```use``` Command --> This starts an exploit of choice with options that you can view.
+1. The ```use``` Command --> This starts an exploit of choice with options that you can view. Viewing the options is handy for identifying your system information and understanding how to configure the payload.
 
 ```
 use exploit/multi/http/<exploit_name> [this is an example location]
 options
 ```
 
-2. 
+2. Changing the Options --> This enables the user to change the options associated with the payload before launching the exploit. This can include configuring the remote host (**RHOST**), the target path (**TARGETURI**), the port (**LPORT**), and the credentials of a user on the target system if accessible (**USERNAME** and **PASSWORD**).
+
+```
+set RHOSTS <IP>
+set TARGETURI <path>
+set LPORT <port>
+set USERNAME <user>
+set PASSWORD <password>
+```
+
+3. 
