@@ -62,5 +62,7 @@ This wiki covers Ethical Hacking and Penetration Testing (SEC-335). This course 
 ### Week 11: Permission Errors
 [Exploiting Nancurunir Lab and Reflection](https://github.com/AidanP017/Aidan-SEC-335/wiki/Exploiting-Nancurunir-Lab-and-Reflection)
 
+[Hunting Techniques: SUID Programs and World‐Writable Files](https://github.com/AidanP017/Aidan-SEC-335/wiki/Hunting-Techniques:-SUID-Programs-and-World%E2%80%90Writable-Files)
+
 ### Week 13: The Metasploit Framework
 [Metasploit Documentation](https://github.com/AidanP017/Aidan-SEC-335/wiki/Metasploit-Documentation)
